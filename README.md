@@ -1,4 +1,22 @@
-# The Lantern Keeper's Door
+# point-and-click-game
+
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/logs-id/point-and-click-game/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/logs-id/point-and-click-game/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+The Lantern Keeper's Door — dusk is falling on the cove and the lighthouse lamp is dry. Mira must light it before full dark so the boats can steer home: fetch the brass key from the shed, ask Old Tomas, unlock the cellar for the oil can, pour it into the lamp.
+
+## Run it
+
+```sh
+# serve game/ with any static server, then open game/index.html
+# or hand it in:
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=20mk1hsy&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
 
 A small, complete point-and-click adventure. Dusk is falling on the cove and
 the lighthouse lamp is dry. Mira, the lantern keeper, must light it before
